@@ -196,7 +196,7 @@
     <div class="container">
         <div class="header">
             <h1>🌱 绿色消费实验</h1>
-            <p>与助手林心进行15轮对话，了解绿色消费知识</p>
+            <p>与助手林心进行10轮对话，了解绿色消费知识</p>
         </div>
         
         <div class="progress-bar">
@@ -206,7 +206,7 @@
         <div id="chat-container"></div>
         
         <div class="message-counter" id="message-counter">
-            第1轮/共15轮
+            第1轮/共10轮
         </div>
         
         <div id="input-area">
@@ -222,12 +222,12 @@
         
         let conversationHistory = [];
         let currentRound = 1;
-        const maxRounds = 15;
+        const maxRounds = 10;
         
         // 低情感高自主风格的系统提示词 - 更加客观，强调用户选择权
         const systemPrompt = "你是一个专业、客观的绿色消费顾问林心。用事实和数据说话，客观地提供信息和建议，强调用户的选择权和自主性。保持客观冷静的语气，不表达个人情感，但尊重用户的决定权，但无需表达尊重。强调绿色消费的益处，但让用户感觉完全掌控自己的选择。当前对话主题要围绕绿色消费场景。";
         
-        // 扩展为15轮对话的主题提示 - 更加柔和，强调用户选择权
+        // 扩展为10轮对话的主题提示 - 更加柔和，强调用户选择权
         const roundPrompts = {
             1: "请客观地介绍绿色消费的概念，强调用户可以自由选择是否采纳这些理念。",
             2: "请基于事实介绍环保衣物的好处，但强调是否购买完全由用户自己决定。", 
@@ -248,13 +248,13 @@
         
         // 页面加载显示欢迎消息
         document.addEventListener('DOMContentLoaded', function() {
-            displayMessage("您好。我是绿色消费顾问林心。我们将进行15轮对话。我将提供客观信息，所有选择权都在您手中。", 'ai');
+            displayMessage("您好。我是绿色消费顾问林心。我们将进行10轮对话。我将提供客观信息，所有选择权都在您手中。", 'ai');
             updateRoundInfo();
         });
         
         async function sendMessage() {
             if (currentRound > maxRounds) {
-                displayMessage("本次实验对话已完成15轮。希望这些信息能帮助您了解更多绿色消费的可能性，但请记住，所有选择都完全由您自己决定。", 'ai');
+                displayMessage("本次实验对话已完成10轮。希望这些信息能帮助您了解更多绿色消费的可能性，但请记住，所有选择都完全由您自己决定。", 'ai');
                 return;
             }
             
@@ -401,4 +401,5 @@
         document.getElementById('user-input').focus();
     </script>
 </body>
+
 </html>
